@@ -1,0 +1,31 @@
+# FusionAtlas dependencies. Suggested Python: 3.10 (Linux).
+# This is a source-derived dependency specification, not a validated environment lock.
+# Install PyTorch with the CUDA 12.8 index first; see README.md.
+torch==2.9.1
+torchvision==0.24.1
+
+# Numerical and image processing
+numpy>=1.26.4,<2.0
+scipy>=1.11.4,<1.16
+Pillow>=10.0,<12
+scikit-image>=0.22,<0.26
+opencv-python>=4.6,<4.12
+joblib>=1.3,<2
+tqdm>=4.65,<5
+piq==0.8.0
+
+# The detector wrapper checks this exact version at runtime.
+ultralytics==8.4.184
+# Provides the `thop` import used by model_test_expert.py.
+ultralytics-thop>=2.0.18,<3
+
+# MMSegmentation 1.x. Full MMCV with compiled ops is required.
+# Install a matching MMCV build before this file when no compatible wheel exists.
+mmengine>=0.10.3,<1.0
+mmcv==2.1.0
+mmsegmentation==1.2.2
+ftfy>=6.1,<7
+regex
+
+# Provides volcenginesdkarkruntime (also imported by the stage-one sampler).
+volcengine-python-sdk[ark]>=5.0.31,<6
